@@ -13,6 +13,10 @@ npm run dev
 
 Open the local URL printed by Vite. To create a production build, run `npm run build`; `npm run preview` serves that build locally.
 
+## Deploy to GitHub Pages
+
+The `main` branch workflow in `.github/workflows/deploy.yml` builds and deploys the app to GitHub Pages after each push. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. The Vite base path is configured for this repository name.
+
 ## The user and problem
 
 The primary user is a logistics coordinator overseeing multiple transport modes and carrier partners. Their workday is exception-driven: they need to identify shipments most likely to arrive late, understand why, and document the next carrier touchpoint without losing sight of the rest of the network.
